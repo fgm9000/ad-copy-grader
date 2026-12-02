@@ -1,6 +1,7 @@
 """Runtime configuration and environment settings."""
 
 import json
+from contextlib import suppress
 from functools import lru_cache
 from typing import Annotated, Any
 
@@ -39,7 +40,7 @@ class Settings(BaseSettings):
             if not cleaned:
                 return []
             if cleaned.startswith("[") and cleaned.endswith("]"):
-                try:
+                with suppress(json.JSONDecodeError):
                     parsed = json.loads(cleaned)
                     if isinstance(parsed, list):
                         return [
@@ -47,8 +48,6 @@ class Settings(BaseSettings):
                             for item in parsed
                             if isinstance(item, str) and item.strip()
                         ]
-                except json.JSONDecodeError:
-                    pass
             return [item.strip() for item in cleaned.split(",") if item.strip()]
         return []
 

@@ -1,6 +1,7 @@
 """Evaluation test cases (16 bilingual scenarios) and assertions for Promptfoo."""
 
 import json
+from contextlib import suppress
 from copy import deepcopy
 from pathlib import Path
 from typing import Any
@@ -326,12 +327,10 @@ def _to_list(val: Any) -> list[str]:
     if isinstance(val, list):
         return [str(x) for x in val]
     if isinstance(val, str):
-        try:
+        with suppress(ValueError):
             p = json.loads(val)
             if isinstance(p, list):
                 return [str(x) for x in p]
-        except ValueError:
-            pass
         return [s.strip() for s in val.split(",") if s.strip()]
     return [str(val)]
 
