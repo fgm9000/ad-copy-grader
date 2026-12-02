@@ -61,10 +61,14 @@ OPENAPI_EXAMPLES: dict[str, Any] = {
                 "Book Your Evaluation Today",
             ],
             "descriptions": [
-                "Restore your smile with permanent titanium dental implants. "
-                "Schedule your consultation today.",
-                "Experienced oral surgeons, 3D CBCT digital imaging, and "
-                "flexible 12x payment plans available.",
+                (
+                    "Restore your smile with permanent titanium dental implants. "
+                    + "Schedule your consultation today."
+                ),
+                (
+                    "Experienced oral surgeons, 3D CBCT digital imaging, and "
+                    + "flexible 12x payment plans available."
+                ),
             ],
             "path1": "implants",
             "path2": "austin",
@@ -110,10 +114,14 @@ OPENAPI_EXAMPLES: dict[str, Any] = {
                 "Schedule Evaluation Online",
             ],
             "descriptions": [
-                "Restore your confidence with titanium dental implants. "
-                "Schedule your consultation today.",
-                "Advanced 3D digital planning and gentle oral surgery. "
-                "Flexible payment options available.",
+                (
+                    "Restore your confidence with titanium dental implants. "
+                    + "Schedule your consultation today."
+                ),
+                (
+                    "Advanced 3D digital planning and gentle oral surgery. "
+                    + "Flexible payment options available."
+                ),
             ],
             "path1": "implants",
             "path2": "consultation",
@@ -157,10 +165,14 @@ OPENAPI_EXAMPLES: dict[str, Any] = {
                 "Schedule Evaluation Online",
             ],
             "descriptions": [
-                "Restore your confidence with titanium dental implants. "
-                "Schedule your consultation today.",
-                "Advanced 3D digital planning and gentle oral surgery. "
-                "Flexible payment options available.",
+                (
+                    "Restore your confidence with titanium dental implants. "
+                    + "Schedule your consultation today."
+                ),
+                (
+                    "Advanced 3D digital planning and gentle oral surgery. "
+                    + "Flexible payment options available."
+                ),
             ],
             "path1": "implants",
             "path2": "consultation",
@@ -203,10 +215,14 @@ OPENAPI_EXAMPLES: dict[str, Any] = {
                 "Agende Sua Avaliação Hoje",
             ],
             "descriptions": [
-                "Recupere a segurança ao sorrir com implantes dentários. "
-                "Agende sua avaliação hoje.",
-                "Planejamento digital 3D e cirurgia guiada de alta precisão. "
-                "Parcelamento em até 12x.",
+                (
+                    "Recupere a segurança ao sorrir com implantes dentários. "
+                    + "Agende sua avaliação hoje."
+                ),
+                (
+                    "Planejamento digital 3D e cirurgia guiada de alta precisão. "
+                    + "Parcelamento em até 12x."
+                ),
             ],
             "path1": "implantes",
             "path2": "avaliacao",
